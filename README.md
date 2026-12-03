@@ -37,7 +37,8 @@ Technocite_PreformationOdoo__PostgreSQL/
 ├── docs/             → data models (Looping model, gaming platform schema)
 ├── exercices/        → exercise statements (.md) and solutions (.sql)
 ├── ressources/       → course material (PDF)
-└── scripts/          → database setup scripts and table creation demo
+├── scripts/          → database setup scripts and table creation demo
+└── theory/           → theory sheets (one per theme)
 ```
 
 ### Demos
@@ -65,6 +66,19 @@ Technocite_PreformationOdoo__PostgreSQL/
 - [`ressources/postgresql-cheat-sheet.pdf`](./ressources/postgresql-cheat-sheet.pdf): cheat sheet
 - [`ressources/procedure_installation_postgresql.pdf`](./ressources/procedure_installation_postgresql.pdf): installation guide
 <!-- /auto:contenu -->
+
+<!-- auto:theorie -->
+## 📖 Theory
+
+| Sheet | Theme |
+|---|---|
+| [`theory/00-creating-tables-and-constraints.md`](./theory/00-creating-tables-and-constraints.md) | Creating tables and constraints |
+| [`theory/01-select-filtering-and-sorting.md`](./theory/01-select-filtering-and-sorting.md) | `SELECT`, filtering and sorting |
+| [`theory/02-functions-and-aggregates.md`](./theory/02-functions-and-aggregates.md) | Functions, `CASE` and aggregates (`GROUP BY`, `ROLLUP`, `HAVING`) |
+| [`theory/03-joins-and-set-operators.md`](./theory/03-joins-and-set-operators.md) | Joins and set operators |
+| [`theory/04-subqueries-and-ctes.md`](./theory/04-subqueries-and-ctes.md) | Subqueries and CTEs |
+| [`theory/05-dml-and-transactions.md`](./theory/05-dml-and-transactions.md) | DML and transactions |
+<!-- /auto:theorie -->
 
 <!-- auto:exercices -->
 ## 📝 Exercises
